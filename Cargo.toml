@@ -1,0 +1,17 @@
+[workspace]
+members = [
+    "crates/fabric-types",
+    "crates/fabric-spec",
+    "crates/fabric-registry",
+    "crates/fabric-adapters",
+    "crates/fabric-quota",
+    "crates/fabric-graph",
+    "crates/fabric-dispatch",
+    "crates/fabric-workspace",
+    "crates/fabric-records",
+    "crates/fabric-verify",
+    "crates/fabric-organelles",
+    "crates/fabric-driver",
+    "crates/fabric-organelle",
+]
+resolver = "2"
